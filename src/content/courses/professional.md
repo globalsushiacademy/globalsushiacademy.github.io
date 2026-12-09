@@ -5,7 +5,7 @@ tagline: "Eight weeks of intensive training – from the precise cut to the fini
 duration: "8 weeks, Tuesday to Sunday"
 format: "Daily training plus a practical phase during live restaurant service"
 level: "From a committed start to extending existing kitchen experience"
-price: "€7,140 incl. 19% VAT (€6,000 net)"
+price: "€7,318.50 incl. 19% VAT (course fee €7,140 + registration fee €178.50)"
 certificate: "Global Sushi Academy certificate – an academy-issued qualification, not a state-recognised vocational qualification"
 heroImage: "../../assets/images/course-professional-hero.jpg"
 heroImageAlt: "An avocado-topped sushi roll garnished with micro herbs and a citrus glaze, sliced and plated."
@@ -133,11 +133,26 @@ on request.
 | | Net | VAT (19%) | Gross |
 |---|--:|--:|--:|
 | Course fee | €6,000.00 | €1,140.00 | €7,140.00 |
+| Registration fee | €150.00 | €28.50 | €178.50 |
+| **Total** | **€6,150.00** | **€1,168.50** | **€7,318.50** |
 
 The academy provides training and practical experience. Subsequent
 employment, a particular salary, job placement or official approval is not
 guaranteed. Questions about residence, visas and work permits must be
 clarified independently with the relevant authorities.
+
+## Registration
+
+1. Download the [registration form (PDF)](/registration-form.pdf) and fill it
+   in on screen or by hand.
+2. Sign it and send it to
+   [info@globalsushiacademy.com](mailto:info@globalsushiacademy.com).
+3. We confirm your place and send you an invoice for the registration fee.
+
+The registration fee is charged in addition to the course fee. It is
+non-refundable once your statutory 14-day right of withdrawal has expired;
+the right of withdrawal itself is not affected. The withdrawal information and
+a model withdrawal form are included in the registration form.
 
 ## Request course information
 

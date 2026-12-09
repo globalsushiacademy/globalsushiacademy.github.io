@@ -5,7 +5,7 @@ tagline: "Acht Wochen intensive Ausbildung – vom präzisen Schnitt bis zur fer
 duration: "8 Wochen, Dienstag bis Sonntag"
 format: "Tägliches Training und Praxisphase im laufenden Restaurantbetrieb"
 level: "Vom engagierten Einstieg bis zur Erweiterung vorhandener Küchenerfahrung"
-price: "7.140 € inkl. 19 % MwSt. (6.000 € netto)"
+price: "7.318,50 € inkl. 19 % MwSt. (Kursgebühr 7.140 € + Anmeldegebühr 178,50 €)"
 certificate: "Zertifikat der Global Sushi Academy – ein institutseigener Qualifikationsnachweis, kein staatlich anerkannter Berufsabschluss"
 heroImage: "../../assets/images/course-professional-hero.jpg"
 heroImageAlt: "Eine Sushi-Rolle mit Avocado, garniert mit Microgreens und Zitrusglasur, aufgeschnitten und angerichtet."
@@ -137,11 +137,27 @@ mitgeteilt.
 | | Netto | MwSt. (19 %) | Brutto |
 |---|--:|--:|--:|
 | Kursgebühr | 6.000,00 € | 1.140,00 € | 7.140,00 € |
+| Anmeldegebühr | 150,00 € | 28,50 € | 178,50 € |
+| **Gesamt** | **6.150,00 €** | **1.168,50 €** | **7.318,50 €** |
 
 Die Academy vermittelt Ausbildung und Praxiserfahrung. Eine anschließende
 Beschäftigung, bestimmte Vergütung, Vermittlung oder behördliche Genehmigung
 wird nicht garantiert. Aufenthalts-, Visa- und Arbeitserlaubnisfragen sind
 eigenständig mit den zuständigen Stellen zu klären.
+
+## Anmeldung
+
+1. Laden Sie das [Anmeldeformular (PDF)](/registration-form.pdf) herunter und
+   füllen Sie es am Bildschirm oder von Hand aus.
+2. Unterschreiben Sie es und senden Sie es an
+   [info@globalsushiacademy.com](mailto:info@globalsushiacademy.com).
+3. Wir bestätigen Ihren Platz und senden Ihnen die Rechnung für die
+   Anmeldegebühr.
+
+Die Anmeldegebühr wird zusätzlich zur Kursgebühr berechnet. Sie wird nach
+Ablauf der gesetzlichen Widerrufsfrist von 14 Tagen nicht erstattet; Ihr
+Widerrufsrecht bleibt davon unberührt. Die Widerrufsbelehrung und ein
+Muster-Widerrufsformular sind im Anmeldeformular enthalten.
 
 ## Jetzt Kursinformationen anfragen
 
