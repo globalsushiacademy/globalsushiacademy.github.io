@@ -151,8 +151,10 @@ eigenständig mit den zuständigen Stellen zu klären.
    füllen Sie es am Bildschirm oder von Hand aus.
 2. Unterschreiben Sie es und senden Sie es an
    [info@globalsushiacademy.com](mailto:info@globalsushiacademy.com).
-3. Wir bestätigen Ihren Platz und senden Ihnen die Rechnung für die
-   Anmeldegebühr.
+3. Überweisen Sie die Anmeldegebühr von 178,50 € auf das im Formular
+   genannte Konto. Ihre Anmeldung ist abgeschlossen, sobald Formular und
+   Gebühr bei uns eingegangen sind. Die Kursgebühr wird später gezahlt; den
+   Termin teilen wir Ihnen mit.
 
 Die Anmeldegebühr wird zusätzlich zur Kursgebühr berechnet. Sie wird nach
 Ablauf der gesetzlichen Widerrufsfrist von 14 Tagen nicht erstattet; Ihr

@@ -147,7 +147,9 @@ clarified independently with the relevant authorities.
    in on screen or by hand.
 2. Sign it and send it to
    [info@globalsushiacademy.com](mailto:info@globalsushiacademy.com).
-3. We confirm your place and send you an invoice for the registration fee.
+3. Transfer the registration fee of €178.50 to the bank account given on the
+   form. Your registration is complete once the form and the fee have arrived.
+   The course fee is paid later; we will tell you the due date.
 
 The registration fee is charged in addition to the course fee. It is
 non-refundable once your statutory 14-day right of withdrawal has expired;
