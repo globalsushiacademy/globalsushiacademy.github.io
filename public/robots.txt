@@ -1,3 +1,4 @@
-# BETA: not for indexing. Restore the production robots.txt at launch.
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://globalsushiacademy.com/sitemap-index.xml
