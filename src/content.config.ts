@@ -65,4 +65,21 @@ const testimonials = defineCollection({
   }),
 });
 
-export const collections = { courses, coursesDe, faq, testimonials };
+// Gallery photos, one YAML file per photo. Edited by the owner through
+// Pages CMS (see .pages.yml). `image` is the path Pages CMS writes
+// (/gallery/<file>); gallery.astro resolves it by file name against
+// src/assets/gallery/ so astro:assets can optimise it.
+const gallery = defineCollection({
+  loader: glob({ pattern: '*.{yml,yaml}', base: './src/content/gallery' }),
+  schema: z.object({
+    image: z.string().min(1),
+    alt: z.string().min(1),
+    alt_de: z.string().optional(),
+    date: z.coerce.date(),
+    wide: z.boolean().default(false),
+    // Only photos with consent confirmed are published.
+    consent: z.boolean().default(false),
+  }),
+});
+
+export const collections = { courses, coursesDe, faq, testimonials, gallery };

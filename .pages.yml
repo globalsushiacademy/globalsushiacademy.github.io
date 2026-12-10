@@ -1,0 +1,73 @@
+# Pages CMS (https://pagescms.org): lets the owner add gallery photos from a
+# browser, without touching code. Only the gallery is editable here; all other
+# content is edited in the source files.
+#
+# Each saved photo is one commit to main, which deploys the site. Images go to
+# src/assets/gallery/ and are optimised at build time; the "Shrink gallery
+# uploads" workflow then resizes large originals and strips their metadata.
+
+media:
+  - name: gallery
+    label: Gallery photos
+    input: src/assets/gallery
+    output: /gallery
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 20MB
+
+content:
+  - name: gallery
+    label: Gallery
+    type: collection
+    path: src/content/gallery
+    format: yaml
+    filename: '{year}-{month}-{day}-{hour}{minute}{second}.yml'
+    view:
+      fields: [image, alt, date, consent]
+      primary: alt
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: image
+        label: Photo
+        type: image
+        required: true
+        description: A JPG, PNG or WebP photo. Phone photos are fine; they are resized automatically.
+        options:
+          media: gallery
+      - name: alt
+        label: Description (English)
+        type: text
+        required: true
+        description: >-
+          One sentence describing what the photo shows, for blind visitors and
+          search engines. For example "Students roll uramaki at the academy
+          while Ram Kaji Gosai watches." Not just "sushi".
+      - name: alt_de
+        label: Beschreibung (Deutsch)
+        type: text
+        required: true
+        description: Der gleiche Satz auf Deutsch.
+      - name: date
+        label: Date added
+        type: date
+        required: true
+        description: Newest photos are shown first.
+        options:
+          format: yyyy-MM-dd
+      - name: wide
+        label: Show large
+        type: boolean
+        default: false
+        description: Only for landscape photos with a lot going on, such as a group photo.
+      - name: consent
+        label: Consent confirmed
+        type: boolean
+        default: false
+        description: >-
+          Switch on only if everyone recognisable in the photo agreed to it
+          being published. Photos without people (food, the building) can be
+          switched on directly. The photo is not shown on the website until
+          this is on.
