@@ -11,6 +11,8 @@ const courseSchema = ({ image }: SchemaContext) =>
       order: z.number(),
       // When set, the page offers a date-request email for this offer.
       requestOffer: z.string().optional(),
+      // Search/meta description; falls back to the tagline when absent.
+      description: z.string().optional(),
       tagline: z.string(),
       duration: z.string(),
       format: z.string(),
@@ -19,6 +21,10 @@ const courseSchema = ({ image }: SchemaContext) =>
       // "€7,140 incl. 19% VAT (€6,000 net)".
       price: z.string(),
       certificate: z.string().optional(),
+      // When set, the page shows a registration box linking this form.
+      registrationForm: z.string().optional(),
+      // One line on fees and payment, shown in the registration box.
+      registrationNote: z.string().optional(),
       // `image()` validates the path resolves to a real asset and gives Astro
       // an optimizable reference; kept as two fields (not one object) because
       // content-collection `image()` helpers can't be nested inside z.object().

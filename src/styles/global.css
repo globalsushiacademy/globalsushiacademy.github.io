@@ -185,6 +185,20 @@ body {
   margin-top: 0.4em;
 }
 
+.markdown-body ol {
+  list-style: decimal;
+  padding-left: 1.5em;
+}
+
+.markdown-body ol > * + * {
+  margin-top: 0.75em;
+}
+
+.markdown-body ol > li::marker {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
 .markdown-body strong {
   font-weight: 600;
 }

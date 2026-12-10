@@ -20,7 +20,7 @@ export type Lang = keyof typeof languages;
 export const ui = {
   en: {
     'site.name': 'Global Sushi Academy',
-    'site.tagline': 'Master the Art of Authentic Japanese Sushi',
+    'site.tagline': 'Authentic Japanese Sushi Training in Lübeck',
     'nav.courses': 'Courses',
     'nav.about': 'About',
     'nav.certification': 'Certification',
@@ -35,17 +35,23 @@ export const ui = {
     'footer.imprint': 'Imprint',
     'footer.privacy': 'Privacy Policy',
     'footer.rights': 'All rights reserved.',
+    'footer.years': 'to',
+    'contact.phone': 'Phone',
+    'contact.whatsapp': 'WhatsApp',
     'beta.notice': 'Beta version: this website is a work in progress. Content, prices and course details may still change.',
-    'lang.switch': 'Sprache wechseln: Deutsch',
+    'lang.switch': 'Sprache wechseln Deutsch',
     'cta.courses': 'View courses',
     'cta.contact': 'Contact us',
     '404.title': 'Page not found',
-    '404.body': 'That page does not exist. It may have moved during our site rebuild.',
+    '404.body':
+      'That page is unavailable. It may have moved during our recent website update. Please return to the homepage to view our current courses.',
+    '404.description':
+      'That page is unavailable. Return to the Global Sushi Academy homepage to explore our courses in Lübeck.',
     '404.home': 'Go to the homepage',
   },
   de: {
     'site.name': 'Global Sushi Academy',
-    'site.tagline': 'Die Kunst des authentischen japanischen Sushi',
+    'site.tagline': 'Authentische japanische Sushiausbildung in Lübeck',
     'nav.courses': 'Kurse',
     'nav.about': 'Über uns',
     'nav.certification': 'Zertifikat',
@@ -60,13 +66,18 @@ export const ui = {
     'footer.imprint': 'Impressum',
     'footer.privacy': 'Datenschutzerklärung',
     'footer.rights': 'Alle Rechte vorbehalten.',
+    'footer.years': 'bis',
+    'contact.phone': 'Telefon',
+    'contact.whatsapp': 'WhatsApp',
     'beta.notice': 'Beta-Version: Diese Website befindet sich im Aufbau. Inhalte, Preise und Kursdetails können sich noch ändern.',
-    'lang.switch': 'Switch language: English',
+    'lang.switch': 'Switch language English',
     'cta.courses': 'Kurse ansehen',
     'cta.contact': 'Kontakt aufnehmen',
     '404.title': 'Seite nicht gefunden',
     '404.body':
-      'Diese Seite existiert nicht. Möglicherweise wurde sie beim Relaunch verschoben.',
+      'Diese Seite ist aktuell nicht verfügbar. Möglicherweise wurde sie bei der Überarbeitung unserer Website verschoben. Kehren Sie gerne zur Startseite zurück, um unsere Kurse anzusehen.',
+    '404.description':
+      'Diese Seite ist aktuell nicht verfügbar. Kehren Sie zur Startseite der Global Sushi Academy zurück.',
     '404.home': 'Zur Startseite',
   },
 } as const;

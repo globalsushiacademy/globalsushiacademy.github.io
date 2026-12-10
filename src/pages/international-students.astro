@@ -1,5 +1,7 @@
 ---
+import { Image } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import groupPhoto from '../assets/images/gallery-graduation-group.jpg';
 import { getLangFromUrl } from '../i18n/ui';
 import { copy } from '../i18n/copy';
 
@@ -11,6 +13,12 @@ const c = copy[lang].international;
   <section class="mx-auto max-w-3xl px-4 py-20">
     <p class="text-xs uppercase tracking-widest text-[var(--color-accent)]">{c.eyebrow}</p>
     <h1 class="mt-3 font-[family-name:var(--font-display)] text-4xl">{c.heading}</h1>
+    <Image
+      src={groupPhoto}
+      alt={c.imageAlt}
+      width={800}
+      class="mt-8 w-full object-cover"
+    />
 
     <div class="markdown-body mt-10">
       <p>{c.p1}</p>
